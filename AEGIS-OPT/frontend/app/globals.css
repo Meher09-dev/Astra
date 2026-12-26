@@ -1,0 +1,8 @@
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600&family=IBM+Plex+Sans&display=swap");
+body{margin:0;background:#06101f;color:#dcecff;font:14px "IBM Plex Sans",sans-serif}
+h1,h2{font-family:"Chakra Petch",sans-serif;margin:0 0 8px;color:#4fe3ff}h2{font-size:16px}
+main{padding:16px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+header,.wide{grid-column:1/-1}section{background:#0a1830;border:1px solid #1d5a96;border-radius:6px;padding:12px;box-shadow:0 0 12px #1479ff22;overflow:auto}
+button,select,input{background:#0e2a4f;color:#dcecff;border:1px solid #2b9bd6;border-radius:4px;padding:6px 9px;margin:2px}
+button{cursor:pointer}button:disabled{opacity:.5}svg{width:100%;max-height:70vh}svg text{fill:#dcecff;font-size:14px}
+.bar{height:8px;background:#21d4fd}.old{background:#47607f}td,th{padding:3px 8px;text-align:right}pre{white-space:pre-wrap}
